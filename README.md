@@ -1,7 +1,7 @@
 # Ex. No. 3 — Scenario-Based Report Development Utilizing Diverse Prompting Techniques
 
-**Date:** 20.08.2026
-**Register Number:** 212223230217
+**Date:** 07-12-26
+**Register Number:** 212225060216
 
 ## Aim
 
