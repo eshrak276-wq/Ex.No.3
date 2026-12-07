@@ -1,6 +1,6 @@
 # Ex. No. 3 — Scenario-Based Report Development Utilizing Diverse Prompting Techniques
 
-**Date:** 07-12-26
+**Name:** Rakesh Kumar
 **Register Number:** 212225060216
 
 ## Aim
